@@ -1,4 +1,4 @@
-export const BASE_URL = 'https://careeros-kqfw.onrender.com'
+export const BASE_URL = 'https://career-os-api.krisharma.xyz'
 
 export function getToken() {
   return localStorage.getItem('accessToken')
